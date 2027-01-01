@@ -23,7 +23,8 @@ export default function TiltedCard({
     showMobileWarning = true,
     showTooltip = true,
     overlayContent = null,
-    displayOverlayContent = false
+    displayOverlayContent = false,
+    onClick
 }) {
     const ref = useRef(null);
 
@@ -81,8 +82,10 @@ export default function TiltedCard({
             className="tilted-card-figure"
             style={{
                 height: containerHeight,
-                width: containerWidth
+                width: containerWidth,
+                cursor: onClick ? 'pointer' : undefined
             }}
+            onClick={onClick}
             onMouseMove={handleMouse}
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}

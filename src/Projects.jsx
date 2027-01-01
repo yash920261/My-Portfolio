@@ -32,6 +32,7 @@ function Projects() {
                             VideoMind AI
                         </p>
                     }
+                    onClick={() => window.open("https://videomind-ai-p69a.onrender.com", "_blank", "noopener,noreferrer")}
                 />
                 <TiltedCard
                     imageSrc={Project2}
@@ -50,6 +51,7 @@ function Projects() {
                             Amazon
                         </p>
                     }
+                    onClick={() => window.open("https://amazon-frontend-tdsg.onrender.com", "_blank", "noopener,noreferrer")}
                 />
 
 
