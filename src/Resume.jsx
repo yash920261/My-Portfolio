@@ -55,6 +55,13 @@ function Resume() {
             <ol className='education'>
                 <li className='education-item work-exp'>
                     <div className='ed-field'>
+                        <p className='ed-header'>Full Stack Developer Intern – Codec Technologies</p>
+                        <p className='ed-time'>June 2026 — July 2026</p>
+                        <p className='ed-detail'>Developed an AI-powered platform that transforms YouTube videos into an interactive, searchable knowledge base. Implemented context-aware AI question answering with timestamp-aware retrieval to improve navigation of long educational videos. Integrated AI-driven features including automatic note generation, flashcards, and quiz creation to enhance the learning experience.</p>
+                    </div>
+                </li>
+                <li className='education-item work-exp'>
+                    <div className='ed-field'>
                         <p className='ed-header'>Full Stack Developer Intern – Academy of Skill Development</p>
                         <p className='ed-time'>June 2024 — July 2024</p>
                         <p className='ed-detail'>Worked on building full-stack web applications using the MERN stack. Developed responsive user interfaces with React.js and implemented backend logic using Node.js and Express. Gained hands-on experience with RESTful APIs, database design using MongoDB, and version control using Git and GitHub.</p>
@@ -88,9 +95,9 @@ function Resume() {
                     </div>
                 </li>
                 <li className='skill-item'>
-                    <p >Blockchain & Web3 <span>50%</span></p>
+                    <p >Databases (MongoDB, MySQL) <span>60%</span></p>
                     <div className='progress-bar'>
-                        <div className="progress" style={{ width: "50%" }}></div>
+                        <div className="progress" style={{ width: "60%" }}></div>
                     </div>
                 </li>
                 <li className='skill-item'>

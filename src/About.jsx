@@ -3,6 +3,7 @@ import './About.css'
 import WebdevIcon from './assets/webdev-icon.png'
 import StudentIcon from './assets/student-icon.png'
 import SolidityIcon from './assets/solidity-icon.png'
+import brainIcon from './assets/brain-icon.svg'
 import { rocketOutline } from 'ionicons/icons'
 import Underline from './Components/Underline'
 import { IonIcon } from '@ionic/react'
@@ -14,12 +15,8 @@ function About() {
             </div>
             <Underline />
             <div className="my-info">
-                <span>I'm a Computer Science student and full-stack developer from India, passionate about building modern web applications and blockchain-based systems. I enjoy turning complex problems into simple, efficient, and scalable solutions.
-                    My work focuses on developing responsive and user-friendly web applications using React.js and Python, while also exploring decentralized technologies to build secure and transparent systems.
-                    <br />
-                    <br />
-                    I like adding practical value to my projects by combining clean design with strong backend logic.
-                    My goal is to create impactful software that not only works seamlessly but also solves real-world problems. I am continuously learning and experimenting with new technologies to improve my skills and build meaningful projects.
+                <span>I'm a Computer Science Engineering student and aspiring Software Developer from India, passionate about building scalable, efficient, and user-friendly web applications. I enjoy solving complex problems and transforming ideas into practical software solutions. My expertise lies in full-stack development using the MERN stack, including React.js, Node.js, Express.js, and MongoDB. I also have a strong foundation in C++, Data Structures and Algorithms, and Object-Oriented Programming, which helps me approach challenges with an analytical and problem-solving mindset.<br /><br />
+                    Through projects like VideoMind AI and Amazon Clone, I've explored building interactive web applications, integrating AI-powered capabilities, and developing efficient backend systems.I'm always eager to learn new technologies, experiment with innovative ideas, and improve my development skills. My goal is to build impactful software that delivers meaningful solutions to real-world problems.
                 </span>
             </div>
 
@@ -48,8 +45,8 @@ function About() {
                         <img src={SolidityIcon} alt="" />
                     </div>
                     <div className='work-details'>
-                        <h3>Blockchain Systems</h3>
-                        <p>Building secure and transparent decentralized applications for real-world use cases.</p>
+                        <h3>Data Structures & Algorithms</h3>
+                        <p>Strengthening problem-solving skills through algorithmic thinking and practicing 500+ coding problems.</p>
                     </div>
                 </div>
 

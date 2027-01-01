@@ -17,8 +17,8 @@ function Projects() {
 
                 <TiltedCard
                     imageSrc={Project1}
-                    altText="Project Showcase System"
-                    captionText="Project Showcase System"
+                    altText="VideoMind AI"
+                    captionText="VideoMind AI"
                     containerHeight="200px"
                     containerWidth="100%"
                     imageHeight="200px"
@@ -29,14 +29,14 @@ function Projects() {
                     displayOverlayContent
                     overlayContent={
                         <p className="tilted-card-demo-text">
-                            Project Showcase System
+                            VideoMind AI
                         </p>
                     }
                 />
                 <TiltedCard
                     imageSrc={Project2}
-                    altText="Project Showcase System"
-                    captionText="Project Showcase System"
+                    altText="Amazon"
+                    captionText="Amazon"
                     containerHeight="200px"
                     containerWidth="100%"
                     imageHeight="200px"
@@ -47,28 +47,11 @@ function Projects() {
                     displayOverlayContent
                     overlayContent={
                         <p className="tilted-card-demo-text">
-                            Decentralized Voting System
+                            Amazon
                         </p>
                     }
                 />
-                <TiltedCard
-                    imageSrc={Project3}
-                    altText="Project Showcase System"
-                    captionText="Project Showcase System"
-                    containerHeight="200px"
-                    containerWidth="100%"
-                    imageHeight="200px"
-                    imageWidth="100%"
-                    rotateAmplitude={12}
-                    scaleOnHover={1.05}
-                    showMobileWarning={false}
-                    displayOverlayContent
-                    overlayContent={
-                        <p className="tilted-card-demo-text">
-                            NPTEL Certificate Verification System
-                        </p>
-                    }
-                />
+
 
 
 
